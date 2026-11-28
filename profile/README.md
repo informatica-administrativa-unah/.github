@@ -24,4 +24,4 @@ Para practicar con revisión automática: copiá el curso con "Use this template
 
 Las dudas van a [Discussions](https://github.com/orgs/informatica-administrativa-unah/discussions). Reglas: respeto, nada de tareas o exámenes de clases en curso, nada de material con derechos de autor y solo datos inventados.
 
-Licencia MIT. La empezó [James V](https://github.com/Dio77799) y la hacemos crecer entre todos.
+Licencia MIT.
