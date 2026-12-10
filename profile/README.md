@@ -29,6 +29,8 @@ No hace falta saber mucho. Hay tareas chicas para estrenarse:
 
 Más detalle en la [guía para contribuir](https://github.com/informatica-administrativa-unah/.github/blob/main/CONTRIBUTING.md). Si lo tuyo es encontrar errores, abrí un issue de "error en material": también cuenta como aporte.
 
+¿Ya tenés PRs aceptados en proyectos de otras personas? Poné Honduras o tu ciudad en la ubicación de tu perfil de GitHub y aparecés en el [ranking de desarrolladores de Honduras](https://dio77799.github.io/top-github-users-honduras/), que mide aportes aceptados y no commits. Si tu cuenta es nueva, buscate en [talento nuevo](https://dio77799.github.io/top-github-users-honduras/talento-nuevo.html).
+
 Las dudas van a [Discussions](https://github.com/orgs/informatica-administrativa-unah/discussions). Reglas: respeto, nada de tareas o exámenes de clases en curso, nada de material con derechos de autor y solo datos inventados.
 
 El material se armó con ayuda de IA y la comunidad lo revisa. No es oficial de la UNAH.
